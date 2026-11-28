@@ -1,0 +1,12 @@
+{"id":"valid_execution","payload":{"test_id":"TC-1042","test_name":"Login test","status":"passed","duration_seconds":2.43,"environment":"staging","tester":"automation"},"expected":true}
+{"id":"zero_duration","payload":{"test_id":"TC-1043","test_name":"Zero duration test","status":"passed","duration_seconds":0,"environment":"staging","tester":"automation"},"expected":true}
+{"id":"missing_test_id","payload":{"test_name":"Login test","status":"passed","duration_seconds":2.43,"environment":"staging","tester":"automation"},"expected":false}
+{"id":"empty_test_name","payload":{"test_id":"TC-1044","test_name":"","status":"passed","duration_seconds":2.43,"environment":"staging","tester":"automation"},"expected":false}
+{"id":"invalid_status","payload":{"test_id":"TC-1045","test_name":"Login test","status":"unknown","duration_seconds":2.43,"environment":"staging","tester":"automation"},"expected":false}
+{"id":"negative_duration","payload":{"test_id":"TC-1046","test_name":"Login test","status":"passed","duration_seconds":-1,"environment":"staging","tester":"automation"},"expected":false}
+{"id":"boolean_duration","payload":{"test_id":"TC-1047","test_name":"Login test","status":"passed","duration_seconds":true,"environment":"staging","tester":"automation"},"expected":false}
+{"id":"invalid_environment","payload":{"test_id":"TC-1048","test_name":"Login test","status":"passed","duration_seconds":2.43,"environment":"qa","tester":"automation"},"expected":false}
+":"missing_tester","pay_id":"TC-1049","test_name":"Login test","status":"passed","duration_seconds":2.43,"environment":"staging"},"expected":false}
+{"id":"empty_tester","payload":{"test_id":"TC-1050","test_name":"Login test","status":"passed","duration_seconds":2.43,"environment":"staging","tester":""},"expected":false}
+{"id":"null_test_id","payload":{"test_id":null,"test_name":"Login test","status":"passed","duration_seconds":2.43,"environment":"staging","tester":"automation"},"expected":false}
+{"id":"null_status","payload":{"test_id":"TC-1051","test_name":"Login test","status":null,"duration_seconds":2.43,"environment":"staging","tester":"automation"},"expected":false}

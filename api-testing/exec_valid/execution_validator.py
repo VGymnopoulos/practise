@@ -3,6 +3,7 @@ VALID_ENVIRONMENTS = {"dev", "staging", "production"}
 
 
 def validate_execution(payload: dict) -> bool:
+
     if not isinstance(payload, dict):
         return False
 
