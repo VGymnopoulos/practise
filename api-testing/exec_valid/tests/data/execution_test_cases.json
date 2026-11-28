@@ -1,0 +1,96 @@
+[{
+  "id": "valid_execution",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "zero_duration",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "missing_test_id",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "empty_test_name",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "invalid_status",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "negative_duration",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "boolean_duration",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+},
+{
+  "id": "invalid_environment",
+  "payload": {
+    "test_id": "TC-1042",
+    "test_name": "Login test",
+    "status": "passed",
+    "duration_seconds": 2.43,
+    "environment": "staging",
+    "tester": "automation"
+  },
+  "expected": true
+}]
