@@ -21,6 +21,7 @@ VALID_CONTENT_BLANK = """{"payload":{"test_id":"TC-1042","test_name":"Login test
 \n
 {"payload":{"test_id":"TC-1051","test_name":"Account lockout test","status":"failed","duration_seconds":8.43,"environment":"staging","tester":"automation"}}\n"""
 
+EMPTY = """"""
 MALFORMED = """{"payload""TC-1042","test_name":"Login test","status":"passed","duration_seconds":,"environment""staging","tester":"automation"}"""
 
 MALFORMED_LINE_2 = """{"payload":{"test_id":"TC-1043","test_name":"Logout test","status":"passed","duration_seconds":1.82,"environment":"staging","tester":"automation"}}\n
@@ -46,6 +47,12 @@ MALFORMED_LINE_2 = """{"payload":{"test_id":"TC-1043","test_name":"Logout test",
             2,
             id = "valid_ndjson_blank_lines"
         ),
+        pytest.param(
+            EMPTY,
+            0,
+            id = "empty_ndjson"
+        ),
+
 
     ]
 )
